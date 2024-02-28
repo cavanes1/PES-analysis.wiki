@@ -20,18 +20,40 @@ Output files
 * cartgrd.*.dat
 
 ## findcp.x
-Required input files
-* findcp.in
-* Geometry file (ex. geom)
+Usage: For example, perform search on state 1 using "geom" as starting guess by running `./findcp.x geom 1`
 
-For example, perform search on state 1 using "geom" as starting guess by running `findcp.x geom 1`
+Required input files
+* Geometry file (ex. geom)
+* findcp.in (example below)
+```
+&cpsearch
+ niter=999
+ maxdisp=1d-2
+ sadd_search= 'N'
+ /
+```
+
+Output files
+* new.geom
+* molden.freq
+* hessian (in Cartesian coordinates)
+* molden.all
+* old.geom
 
 ## findmex.x
-Required input files
-* mexopt.in
-* Geometry file (ex. geom)
+Usage: For example, perform search on states 1 and 2 using "geom" as starting guess by running `./findmex.x geom 1 2`
 
-For example, perform search on states 1 and 2 using "geom" as starting guess by running `findmex.x geom 1 1`
+Required input files
+* Geometry file (ex. geom)
+* mexopt.in (example below)
+```
+&mexopt
+maxiter=200
+maxd=1.d-2
+/
+```
+
+Output file: new.geom
 
 ## gf.x
 Required input files
