@@ -60,7 +60,9 @@ Required input files
 * energy.all
 * geom.all
 
-Output file: hess
+Output files
+* hess
+* molden.freq
 
 ## basis.x
 Required input files
