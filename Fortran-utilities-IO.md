@@ -66,11 +66,16 @@ Output files
 
 ## basis.x
 Required input files
-* basisest.in - has one parameter: NVS_contour
 * precursor.xyz
 * precursor.hess
 * residual.xyz
 * residual.hess
+* basisest.in (example below)
+```
+ &basisest
+ NVS_contour  =         1d0,
+ /
+```
 
 Output files:
 * InternalCoverage.txt
