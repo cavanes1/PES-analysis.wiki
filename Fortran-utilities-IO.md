@@ -8,7 +8,7 @@
 Required input files
 * geom.all
 * energy.all
-* fit.in
+* fit.in (npoints does not matter)
 * names.all
 
 Output files
